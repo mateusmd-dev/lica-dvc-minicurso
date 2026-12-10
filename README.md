@@ -52,12 +52,12 @@ PowerShell:
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 .\.venv\Scripts\Activate.ps1
 ```
-Confira com `dvc --version`: deve mostrar 3.x.
 
 **0.4 Instalar as dependências**
 ```bash
-pip install -r requirementes.txt
+pip install -r requirements.txt
 ```
+Confira com `dvc --version`: deve mostrar 3.x.
 
 **0.5 Guarde seus dados em variáveis** (troque pelos valores do slide)
 
