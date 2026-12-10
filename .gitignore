@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Arquivos locais do instrutor (senhas e dataset do Kaggle não vão para o Git)
+instrutor/.env
+instrutor/dados/*
+!instrutor/dados/.gitkeep
+
+# Download parcial
+*.part
+
+# Editores / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
