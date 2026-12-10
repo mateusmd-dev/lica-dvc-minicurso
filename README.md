@@ -30,19 +30,14 @@ Use **o mesmo terminal** do começo ao fim. Se abrir outro, repita os passos 0.3
 
 **0.1 Clone o repositório**
 ```
-git clone URL_DO_REPOSITORIO minicurso-dvc
-cd minicurso-dvc
+git clone URL_DO_REPOSITORIO lica-dvc-minicurso
+cd lica-dvc-minicurso
 ```
 
 **0.2 Prepare o ambiente.** O script cria a `.venv` e instala o DVC; leva alguns minutos.
 
 bash:
 ```bash
-python3 -m venv .venv
-```
-
-PowerShell:
-```powershell
 python3 -m venv .venv
 ```
 
@@ -59,7 +54,12 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 ```
 Confira com `dvc --version`: deve mostrar 3.x.
 
-**0.4 Guarde seus dados em variáveis** (troque pelos valores do slide)
+**0.4 Instalar as dependências**
+```bash
+pip install -r requirementes.txt
+```
+
+**0.5 Guarde seus dados em variáveis** (troque pelos valores do slide)
 
 bash:
 ```bash
@@ -77,7 +77,7 @@ $SEMENTE = 4821     # invente um número de 4 dígitos e anote
 ```
 A partir daqui, os comandos são iguais no bash e no PowerShell.
 
-**0.5 Teste a conexão com o MinIO**
+**0.6 Teste a conexão com o MinIO**
 ```
 python scripts/testar_conexao.py --host $IP
 ```
