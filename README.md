@@ -98,7 +98,7 @@ O DVC criou:
 
 O `dvc init` já deixou esses arquivos prontos para commit (veja em *Changes to be committed*). Faça o commit:
 ```
-git commit -m "Inicializa o DVC"
+git commit -m "feat: add dvc"
 ```
 > O DVC precisa de um repositório Git: ele usa o histórico do Git para saber qual versão dos dados pertence a cada commit.
 
@@ -133,7 +133,7 @@ git status
 **2.4 Commit:**
 ```
 git add .dvc/config
-git commit -m "Configura o remote MinIO"
+git commit -m "chore: add config MinIO remote"
 ```
 
 ---
@@ -160,22 +160,12 @@ git status
 - `data/raw/.gitignore` impede que o CSV em si entre no Git.
 - Uma cópia do conteúdo foi para o cache, numa pasta com o início do hash:
 
-bash:
-```bash
-ls -R .dvc/cache/files/md5 | head
-md5sum data/raw/titanic.csv          # no macOS: md5 data/raw/titanic.csv
-```
-PowerShell:
-```powershell
-Get-ChildItem -Recurse .dvc\cache\files\md5
-Get-FileHash -Algorithm MD5 data\raw\titanic.csv
-```
 O hash calculado é o mesmo que está no `.dvc` (o PowerShell mostra em maiúsculas). As **2 primeiras letras** viram o nome da pasta no cache. Isso é o *endereçamento por conteúdo*.
 
 **3.4 Commit, só do ponteiro e do `.gitignore`:**
 ```
 git add data/raw/titanic.csv.dvc data/raw/.gitignore
-git commit -m "Versiona o dataset bruto"
+git commit -m "chore: track raw data"
 ```
 > Não use `git add .` com dados na pasta: o CSV poderia acabar no Git. Adicione os arquivos pelo nome.
 
@@ -213,7 +203,7 @@ Agora versione, compare com o commit anterior e envie:
 ```
 dvc add data/processed/titanic_tratado.csv
 git add data/processed/titanic_tratado.csv.dvc data/processed/.gitignore
-git commit -m "Adiciona dados tratados (v1)"
+git commit -m "feat: add processed data (v1)"
 dvc diff HEAD~1
 dvc push
 ```
@@ -236,7 +226,7 @@ git status
 dvc add data/processed/titanic_tratado.csv
 git diff
 git add data/processed/titanic_tratado.csv.dvc
-git commit -m "Dados tratados v2: FamilySize e IsAlone"
+git commit -m "feat: add new collumns (v2)"
 dvc status --cloud
 dvc push
 ```
