@@ -30,7 +30,7 @@ Use **o mesmo terminal** do começo ao fim. Se abrir outro, repita os passos 0.3
 
 **0.1 Clone o repositório**
 ```
-git clone URL_DO_REPOSITORIO lica-dvc-minicurso
+git clone https://github.com/mateusmd-dev/lica-dvc-minicurso
 cd lica-dvc-minicurso
 ```
 
