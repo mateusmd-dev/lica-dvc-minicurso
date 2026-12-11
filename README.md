@@ -266,7 +266,7 @@ dvc pull
 ls data/raw
 ls data/processed
 dvc status
-git diff --no-index --stat ../minicurso-dvc/data/processed/titanic_tratado.csv data/processed/titanic_tratado.csv
+git diff --no-index --stat ../lica-dvc-minicurso/data/processed/titanic_tratado.csv data/processed/titanic_tratado.csv
 ```
 O último comando não imprime nada quando os dois arquivos são idênticos.
 
